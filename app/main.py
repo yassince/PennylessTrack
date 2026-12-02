@@ -9,4 +9,4 @@ def health():
 
 @app.get("/version")
 def version():
-    return {"version": "0.2"}
+    raise Exception("fallo a proposito")
